@@ -1,0 +1,13 @@
+.animate-item[data-v-eaf90877] {
+  animation: fadeInUp-eaf90877 0.6s cubic-bezier(0.16, 1, 0.3, 1) backwards;
+}
+@keyframes fadeInUp-eaf90877 {
+from {
+    opacity: 0;
+    transform: translateY(24px);
+}
+to {
+    opacity: 1;
+    transform: translateY(0);
+}
+}
